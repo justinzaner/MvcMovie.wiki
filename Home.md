@@ -6,11 +6,11 @@ Part One: Intro to MVC
 
 The ConfigureAuth(IAppBuilder app) method in the startup class.
 
-1. What port is your application running on?
+2. What port is your application running on?
 
 It is running on port http://localhost:49514/
 
-1. What methods get called when you click on the "About" and "Contact" menu items?
+3. What methods get called when you click on the "About" and "Contact" menu items?
 
 The methods that get called are both within the class HomeController. When you click on the "About" menu item it calls the ActionResult About() method. When you click on the "Contact" menu item it calls the ActionResult Contact() method. The code looks like this:
 

@@ -6,7 +6,7 @@ The HomeController is the class and Index() is the method.
 
 2) What port is your application running on?
 
-It is running on port http://localhost:49514/
+It is running on port 49514
 
 3) What methods get called when you click on the "About" and "Contact" menu items?
 

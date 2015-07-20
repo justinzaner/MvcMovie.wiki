@@ -6,6 +6,7 @@ If no connection is specified, Entity Framework will default to using  LocalDB f
    providerName="System.Data.SqlClient" /> 
 
 2) Where are ConnectionStrings stored?
+
 In the web.config file
 
 3) What is the format for a connection string?

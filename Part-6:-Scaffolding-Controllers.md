@@ -4,7 +4,7 @@ The file "jquery.validate.js" which is in the scripts folder.
 
 2) What is the razor directive to repeat each movie?
 
-This is the razor directive
+This is the razor directive:
 
      @foreach (var item in Model) {
           <tr>

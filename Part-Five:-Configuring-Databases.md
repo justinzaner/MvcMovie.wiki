@@ -13,3 +13,5 @@ If no connection is specified, Entity Framework will default to using  LocalDB f
 In the web.config file
 
 3) What is the format for a connection string?
+
+The name of the connection string must match the name of the DbContext class.

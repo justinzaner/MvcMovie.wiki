@@ -8,4 +8,4 @@ It uses the LINQ queries in the Index method of the MovieController.
 
 3) How does the controller know if the user just pressed search (or looking at all the movies)?
 
-The view
+When the user presses the filter button the controller checks to see if the search space is null or empty, and if it is it returns all search results.
